@@ -35,7 +35,7 @@
 3. **检查**：`node tools/cica-workshop.mjs check <文件夹或文件> --json`。每条结果是 `{ code, level, where, message, fix }`：有 `error` 就照 `fix` 改，再查，直到没有 `error`；`warn` 多半有问题，看一下；`info` 是审核时人会看的地方，交给作者时转告。代码表见 [spec/checks.md](spec/checks.md)。和应用投稿前、工坊审核用的是同一份检查代码。装了 `quickjs-emscripten`（在工具旁边 `npm i quickjs-emscripten`）还会查卡里 MVU 变量规则。
 4. **打包**：`node tools/cica-workshop.mjs pack <文件夹>`：卡打成 `.cicapack`，mod 打成 `.cicamod`，插件等单文件作品打成一个 `.json`。`@file` 放进去，`files.json` 自动算，打完会再查一遍。
 5. **在应用里试**：check 没有 error 以后，导入 CicaTavern 看效果和报错。
-   - **mod** 只能试装到**从工坊装过的**那张卡上（「创意工坊 → 已安装 → 从文件装 mod…」）；作者自己导入的卡装不了。没有那张卡时，请作者先从工坊装上原卡再试。你自己试不了（没有工坊源、没有那张卡）就只跑 check 和 pack，把 `.cicamod` 交给作者去试。
+   - **mod** 只能试装到**从工坊装过的**那张卡上（「创意工坊 → 已安装 → 从文件装 mod…」）；作者自己导入的卡装不了。没有那张卡时，请作者先从工坊装上原卡再试。你自己试不了（没有工坊源、没有那张卡）就只跑 check 和 pack，把 `.cicamod` 交给作者去试。手写的 `.cicamod` 现在还不能直接投稿：应用只从「做成 mod…」投 mod，那是作者在应用里对卡做的改动，交给作者时要说清（见教程 06）。
    - 自己能跑 CicaTavern 的：导入，开一段对话看效果，再打开「检查这张卡」（卡的「⋯」里）看有没有「会出错」。
    - 跑不了的：把文件交给作者，请作者导入，把提示条和「设置 → 更多 → 错误日志」里的报错原样发回来，你再改。
    - 插件：装上后「设置 → 更多 → 插件」里列着应用读出来的「能做的事」。告诉作者你预期是哪几项，请他对一对；多出来的说明代码里用了你没想到的函数。
@@ -48,16 +48,17 @@
 | 角色卡 | `templates/card-basic` | [spec/card.md](spec/card.md) | [01](tutorial/01-第一张角色卡.md) | `#card-import`、`#card-edit`、`#card-check` |
 | 带素材的卡 | `templates/card-frame-ui`（带一张界面图） | [spec/cicapack.md](spec/cicapack.md) | [02](tutorial/02-带素材的卡（文件包）.md) | `#card-export-pack`、`#card-import-zip` |
 | 卡片界面 | `templates/card-frame-ui` | [api/cicatavern.md](api/cicatavern.md) | [03](tutorial/03-卡片界面和状态栏.md) | `#card-ui-frames`、`#card-ui-permissions`、`#card-ui-sheet` |
+| 游戏规则 | `templates/card-game-rules` | [spec/card.md](spec/card.md)（`data.extensions.cicatavern.game`） | [04](tutorial/04-游戏规则.md) | `#game-rules`、`#game-skill-adds`、`#game-skill-free` |
 | 插件 | `templates/plugin-panel` | [spec/plugin.md](spec/plugin.md) | [05](tutorial/05-插件.md) | `#plugins`、`#plugins-make`、`#card-script-buttons` |
-| mod | `templates/mod-basic` | [spec/mod.md](spec/mod.md) | | `#workshop-make-mod`、`#workshop-mod-file` |
-| 预设 | `templates/preset` | [spec/preset.md](spec/preset.md) | | `#preset-import` |
-| 正则集 | `templates/regex` | [spec/regex.md](spec/regex.md) | | `#regex-import-export` |
-| 世界书 | `templates/worldbook` | [spec/worldbook.md](spec/worldbook.md) | | `#book-import` |
-| 文风 | `templates/style` | [spec/style.md](spec/style.md) | | `#writing-style` |
-| 界面配色 | `templates/palette` | [spec/palette.md](spec/palette.md) | | `#theme-my-palettes` |
-| 状态栏外观 | `templates/look` | [spec/look.md](spec/look.md) | | `#status-bar-look-library` |
-| 题材包 | `templates/genre` | [spec/genre.md](spec/genre.md) | | `#game-packs` |
-| 投稿 | | [spec/item.md](spec/item.md)（投稿时填的信息） | [10](tutorial/10-投稿和更新.md) | `#workshop-publish`、`#workshop-adult` |
+| mod | `templates/mod-basic` | [spec/mod.md](spec/mod.md) | [06](tutorial/06-给工坊里的卡做%20mod.md) | `#workshop-make-mod`、`#workshop-mod-file` |
+| 预设 | `templates/preset` | [spec/preset.md](spec/preset.md) | [07](tutorial/07-预设、正则集、世界书、文风.md) | `#preset-import` |
+| 正则集 | `templates/regex` | [spec/regex.md](spec/regex.md) | [07](tutorial/07-预设、正则集、世界书、文风.md) | `#regex-import-export` |
+| 世界书 | `templates/worldbook` | [spec/worldbook.md](spec/worldbook.md) | [07](tutorial/07-预设、正则集、世界书、文风.md) | `#book-import` |
+| 文风 | `templates/style` | [spec/style.md](spec/style.md) | [07](tutorial/07-预设、正则集、世界书、文风.md) | `#writing-style` |
+| 界面配色 | `templates/palette` | [spec/palette.md](spec/palette.md) | [08](tutorial/08-界面配色和状态栏外观.md) | `#theme-my-palettes` |
+| 状态栏外观 | `templates/look` | [spec/look.md](spec/look.md) | [08](tutorial/08-界面配色和状态栏外观.md) | `#status-bar-look-library` |
+| 题材包 | `templates/genre` | [spec/genre.md](spec/genre.md) | [09](tutorial/09-题材包.md) | `#game-packs` |
+| 投稿 | | [spec/item.md](spec/item.md)（投稿时填的信息） | [10](tutorial/10-投稿和更新.md)（也讲发新版本、撤回、申诉、换设备） | `#workshop-publish`、`#workshop-update-withdraw`、`#workshop-account`、`#workshop-adult` |
 
 接口：[api/cicatavern.md](api/cicatavern.md)（CicaTavern 对象）、[api/tavern-helper.md](api/tavern-helper.md)（酒馆助手的函数，页面和服务器两边各支持哪些，要什么能力）。检查代码：[spec/checks.md](spec/checks.md)。
 
@@ -76,6 +77,8 @@
 只列样板用到的，数字都照应用代码。每种作品完整的字段表在 [spec/](spec/README.md)。
 
 **角色卡（JSON）**：SillyTavern 的 V2/V3 格式，`data.name` 必填。世界书在 `data.character_book.entries`，正则在 `data.extensions.regex_scripts`。导入时卡里已有同名的卡会问「更新还是另存」。
+
+**游戏规则**：在 `data.extensions.cicatavern.game`。`level` 是 `off` / `light` / `full`；`words` 改叫法；`start.skills`、`start.things` 是开局技能和物品；`skills` 给技能定种类（`strike`、`sweep`、`heal`……），`items` 给物品定用处，`foes` 是敌人图鉴。写法见 [tutorial/04](tutorial/04-游戏规则.md)。**卡已经在应用里时，重新导入（更新或另存）都沿用应用里的旧规则**：试新规则要先删掉旧卡再导入。敌人的图放 `foes/`，在 `cicatavern-pack.json` 里写 `"parts": ["foes"]` 和 `"foes": { "敌人名": "文件名" }`。
 
 **卡片界面代码（`@frame-ui`）**：
 

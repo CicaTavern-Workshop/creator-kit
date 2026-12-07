@@ -35,7 +35,7 @@ The tool is `tools/cica-workshop.mjs`. It uses only modules built into Node 18 o
 3. **Check**: `node tools/cica-workshop.mjs check <folder or file> --json`. Each finding is `{ code, level, where, message, fix }`: fix every `error` as `fix` says and check again until none is left; `warn` is likely a problem, look at it; `info` is what a person looks at in review, pass it on to the author. The codes are in [spec/checks.md](spec/checks.md). These are the same checks the app runs before a submission and the Workshop's review runs. With `quickjs-emscripten` installed beside the tool (`npm i quickjs-emscripten`) it also checks a card's MVU variable rules.
 4. **Pack**: `node tools/cica-workshop.mjs pack <folder>`: a card becomes a `.cicapack`, a mod a `.cicamod`, a plugin or other single-file work one `.json`. `@file` is put in, `files.json` worked out, and the result checked again.
 5. **Try it in the app**: once check shows no error, import it into CicaTavern and look at it and at any errors.
-   - A **mod** can only be tried on the card it is for **as installed from the Workshop** (创意工坊 → 已安装 → 从文件装 mod…, Workshop → Installed → Install a mod from a file); a card the author imported themselves will not take it. Without that card, ask the author to install the original card from the Workshop first. If you cannot try it yourself (no Workshop source, no such card), only run check and pack, and hand the `.cicamod` to the author to try.
+   - A **mod** can only be tried on the card it is for **as installed from the Workshop** (创意工坊 → 已安装 → 从文件装 mod…, Workshop → Installed → Install a mod from a file); a card the author imported themselves will not take it. Without that card, ask the author to install the original card from the Workshop first. If you cannot try it yourself (no Workshop source, no such card), only run check and pack, and hand the `.cicamod` to the author to try. A hand-written `.cicamod` cannot be submitted as it is yet: the app submits a mod only through 「做成 mod…」 (Make into a mod…), from changes made to the card in the app, so tell the author that (tutorial 06).
    - If you can run CicaTavern yourself: import, open a chat and look, then open 「检查这张卡」 (Check this card, in the card's "⋯" menu) and look for 「会出错」 (will break).
    - If you cannot: give the file to the author, ask them to import it and to send back the toast text and any errors from Settings → More → Error log (设置 → 更多 → 错误日志), then fix.
    - Plugins: once installed, Settings → More → Plugins lists what the app read the code may do. Tell the author which items you expect and ask them to compare; an extra one means the code calls something you did not mean to.
@@ -48,16 +48,17 @@ The tool is `tools/cica-workshop.mjs`. It uses only modules built into Node 18 o
 | Character card | `templates/card-basic` | [spec/card.md](spec/card.md) | [01](tutorial/01-第一张角色卡.md) | `#card-import`, `#card-edit`, `#card-check` |
 | Card with assets | `templates/card-frame-ui` (one interface picture) | [spec/cicapack.md](spec/cicapack.md) | [02](tutorial/02-带素材的卡（文件包）.md) | `#card-export-pack`, `#card-import-zip` |
 | Card interface | `templates/card-frame-ui` | [api/cicatavern.md](api/cicatavern.md) | [03](tutorial/03-卡片界面和状态栏.md) | `#card-ui-frames`, `#card-ui-permissions`, `#card-ui-sheet` |
+| Game rules | `templates/card-game-rules` | [spec/card.md](spec/card.md) (`data.extensions.cicatavern.game`) | [04](tutorial/04-游戏规则.md) | `#game-rules`, `#game-skill-adds`, `#game-skill-free` |
 | Plugin | `templates/plugin-panel` | [spec/plugin.md](spec/plugin.md) | [05](tutorial/05-插件.md) | `#plugins`, `#plugins-make`, `#card-script-buttons` |
-| Mod | `templates/mod-basic` | [spec/mod.md](spec/mod.md) | | `#workshop-make-mod`, `#workshop-mod-file` |
-| Preset | `templates/preset` | [spec/preset.md](spec/preset.md) | | `#preset-import` |
-| Regex set | `templates/regex` | [spec/regex.md](spec/regex.md) | | `#regex-import-export` |
-| World book | `templates/worldbook` | [spec/worldbook.md](spec/worldbook.md) | | `#book-import` |
-| Writing style | `templates/style` | [spec/style.md](spec/style.md) | | `#writing-style` |
-| UI palette | `templates/palette` | [spec/palette.md](spec/palette.md) | | `#theme-my-palettes` |
-| Status-bar look | `templates/look` | [spec/look.md](spec/look.md) | | `#status-bar-look-library` |
-| Genre pack | `templates/genre` | [spec/genre.md](spec/genre.md) | | `#game-packs` |
-| Submitting | | [spec/item.md](spec/item.md) (what the author fills in) | [10](tutorial/10-投稿和更新.md) | `#workshop-publish`, `#workshop-adult` |
+| Mod | `templates/mod-basic` | [spec/mod.md](spec/mod.md) | [06](tutorial/06-给工坊里的卡做%20mod.md) | `#workshop-make-mod`, `#workshop-mod-file` |
+| Preset | `templates/preset` | [spec/preset.md](spec/preset.md) | [07](tutorial/07-预设、正则集、世界书、文风.md) | `#preset-import` |
+| Regex set | `templates/regex` | [spec/regex.md](spec/regex.md) | [07](tutorial/07-预设、正则集、世界书、文风.md) | `#regex-import-export` |
+| World book | `templates/worldbook` | [spec/worldbook.md](spec/worldbook.md) | [07](tutorial/07-预设、正则集、世界书、文风.md) | `#book-import` |
+| Writing style | `templates/style` | [spec/style.md](spec/style.md) | [07](tutorial/07-预设、正则集、世界书、文风.md) | `#writing-style` |
+| UI palette | `templates/palette` | [spec/palette.md](spec/palette.md) | [08](tutorial/08-界面配色和状态栏外观.md) | `#theme-my-palettes` |
+| Status-bar look | `templates/look` | [spec/look.md](spec/look.md) | [08](tutorial/08-界面配色和状态栏外观.md) | `#status-bar-look-library` |
+| Genre pack | `templates/genre` | [spec/genre.md](spec/genre.md) | [09](tutorial/09-题材包.md) | `#game-packs` |
+| Submitting | | [spec/item.md](spec/item.md) (what the author fills in) | [10](tutorial/10-投稿和更新.md) (also new versions, withdrawing, appeals, the author key on a new device) | `#workshop-publish`, `#workshop-update-withdraw`, `#workshop-account`, `#workshop-adult` |
 
 Interfaces: [api/cicatavern.md](api/cicatavern.md) (the CicaTavern object), [api/tavern-helper.md](api/tavern-helper.md) (Tavern Helper functions, which work on the page and on the server, and what each needs). Check codes: [spec/checks.md](spec/checks.md). The spec and api pages are in Chinese.
 
@@ -76,6 +77,8 @@ The help file is `docs/help/features.md` in the CicaTavern repository (raw file:
 Only what the templates use; every number is taken from the app's code. The full field tables for each kind are in [spec/](spec/README.md).
 
 **Character card (JSON)**: SillyTavern's V2/V3 format; `data.name` is required. The world book is `data.character_book.entries`; regex scripts are `data.extensions.regex_scripts`. When a card of the same name is already in the list, the import asks whether to update it or keep both.
+
+**Game rules**: in `data.extensions.cicatavern.game`. `level` is `off` / `light` / `full`; `words` renames things; `start.skills` and `start.things` are the starting skills and items; `skills` gives each skill its kind (`strike`, `sweep`, `heal`…), `items` what each item does, `foes` is the bestiary. See [tutorial/04](tutorial/04-游戏规则.md). **When the card is already in the app, importing it again (update or keep both) keeps the rules the app has**: delete the old card before importing to try new rules. Foe pictures go in `foes/`, with `"parts": ["foes"]` and `"foes": { "foe name": "file name" }` in `cicatavern-pack.json`.
 
 **Card interface code (`@frame-ui`)**:
 
