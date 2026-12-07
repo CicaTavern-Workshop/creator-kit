@@ -14,7 +14,7 @@
 
 | 代码 | 级别 | 怎么改 |
 | --- | --- | --- |
-| `abyss-closed` | error（投不了稿） | 深渊区暂未开放：18+ 的作品在 NSFW 男性向、NSFW 女性向、NSFW 全性向三个分区里选一个。 |
+| `abyss-closed` | error（投不了稿） | 深渊区暂未开放：18+ 的作品在 NSFW 全性向、NSFW 男性向、NSFW 女性向三个分区里选一个。 |
 | `type-unknown` | error（投不了稿） | 种类只能是 card、mod、plugin、palette、look、genre、preset、regex、worldbook、style 之一。 |
 | `file-too-big` | error（投不了稿） | 减小文件：压缩图片、去掉用不到的素材；卡的文件包和 mod 的上限比单个文件大。 |
 | `card-unreadable` | error（投不了稿） | 角色卡要是带 chara 或 ccv3 数据的 PNG、角色卡 JSON，或者用 pack 打出来的 .cicapack。 |

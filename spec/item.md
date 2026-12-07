@@ -18,7 +18,7 @@
 | description | string |  | 最多 2000 字 | 详细介绍 |
 | version | string | 必填 | 格式 `^\d+\.\d+\.\d+` | 版本号，写成 1.0.0；更新时要比上一版大 |
 | rating | string | 必填 | 之一：all、15、18 | 分级 |
-| zone | string | 必填 | 之一：sfw、nsfw-m、nsfw-f、nsfw-all、abyss | 分区：全年龄和 15+ 只能是 sfw；18+ 在 nsfw-m、nsfw-f、nsfw-all 里选一个。abyss（深渊区）暂未开放，选了会报 abyss-closed |
+| zone | string | 必填 | 之一：sfw、nsfw-all、nsfw-m、nsfw-f、abyss | 分区：全年龄和 15+ 只能是 sfw；18+ 在 nsfw-all、nsfw-m、nsfw-f 里选一个。abyss（深渊区）暂未开放，选了会报 abyss-closed |
 | ratingWhy | array |  | 最多 6 项 | 分级理由 |
 | ratingWhy[] | string |  | 最多 20 字 | 理由 |
 | tags | array |  | 最多 8 项 | 标签 |

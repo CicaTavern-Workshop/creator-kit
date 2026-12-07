@@ -157,7 +157,7 @@
 | `getCharWorldbookNames` | worldbook | 支持 | 支持 |  |
 | `rebindCharWorldbooks` | worldbook | 不支持 | 不支持 |  |
 | `getChatWorldbookName` | worldbook | 支持 | 支持 |  |
-| `rebindChatWorldbook` | worldbook | 不支持 | 不支持 |  |
+| `rebindChatWorldbook` | worldbook | 支持 | 不支持 |  |
 | `getOrCreateChatWorldbook` | worldbook | 不支持 | 不支持 |  |
 | `createWorldbook` | worldbook | 支持 | 支持 |  |
 | `createOrReplaceWorldbook` | worldbook | 支持 | 支持 |  |

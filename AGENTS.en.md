@@ -9,7 +9,7 @@ You are helping an author make content for the CicaTavern Workshop. Work in the 
 Ask before you start; do not guess:
 
 1. **What kind of work**: a character card, a card with assets (a card pack), a card with a card interface, a plugin, a mod, a preset, a regex set, a world book, a writing style, a UI palette, a status-bar look or a genre pack. Each has a template and a format page (section 4).
-2. **Rating and zone**: all ages, 15+ (some mild violence, horror and the like, nothing explicit), or 18+. All ages and 15+ go in the general zone (一般向); 18+ picks one of the three zones NSFW male-oriented, NSFW female-oriented and NSFW for all. The Abyss (深渊区) is not open yet and cannot be chosen.
+2. **Rating and zone**: all ages, 15+ (some mild violence, horror and the like, nothing explicit), or 18+. All ages and 15+ go in the general zone (一般向); 18+ picks one of the three zones NSFW for all, NSFW male-oriented and NSFW female-oriented. The Abyss (深渊区) is not open yet and cannot be chosen.
 3. **Whether it needs** a card interface (a web page inside replies), scripts, or game rules.
    - When the author says "status bar" (状态栏), ask which: the status bar the app draws from variables (no code; set up in 修改角色卡 → 状态栏), the card's own card interface (only in that card), or a plugin's panel in the right column (in every chat).
    - To show one of the card's values (gold, affection…), ask what the card calls it.

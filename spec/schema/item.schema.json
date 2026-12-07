@@ -41,13 +41,13 @@
       ]
     },
     "zone": {
-      "description": "分区：全年龄和 15+ 只能是 sfw；18+ 在 nsfw-m、nsfw-f、nsfw-all 里选一个。abyss（深渊区）暂未开放，选了会报 abyss-closed",
+      "description": "分区：全年龄和 15+ 只能是 sfw；18+ 在 nsfw-all、nsfw-m、nsfw-f 里选一个。abyss（深渊区）暂未开放，选了会报 abyss-closed",
       "type": "string",
       "enum": [
         "sfw",
+        "nsfw-all",
         "nsfw-m",
         "nsfw-f",
-        "nsfw-all",
         "abyss"
       ]
     },
