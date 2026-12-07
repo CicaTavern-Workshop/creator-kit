@@ -1,5 +1,7 @@
 # AGENTS.en.md: first page for coding agents
 
+This repository: <https://github.com/CicaTavern-Workshop/creator-kit> (mirror in mainland China: <https://cnb.cool/cicatavern/workshop/creator-kit>).
+
 You are helping an author make content for the CicaTavern Workshop. Work in the order below. The Chinese original is [AGENTS.md](AGENTS.md); where the two differ, the Chinese one is right. The tutorials and [RULES.md](RULES.md) are in Chinese for now.
 
 ## 1. Ask the author four things first

@@ -10,6 +10,13 @@
 
 要求：CicaTavern 3.0.0 或更新的版本（工坊、插件从 3.0.0 起才有）。
 
+## 获取
+
+- GitHub：`git clone https://github.com/CicaTavern-Workshop/creator-kit.git`，或者在 <https://github.com/CicaTavern-Workshop/creator-kit> 点「Code → Download ZIP」。
+- 国内镜像：`git clone https://cnb.cool/cicatavern/workshop/creator-kit.git`，或者在 <https://cnb.cool/cicatavern/workshop/creator-kit> 下载压缩包。
+
+检查和打包命令 `tools/cica-workshop.mjs` 在仓库里，装了 Node 18 或更新的版本就能跑。
+
 ## 从哪开始
 
 - 第一次做：读 [00 开始之前](tutorial/00-开始之前.md)，再照 [01 第一张角色卡](tutorial/01-第一张角色卡.md) 做，15 分钟能做完。

@@ -1,5 +1,7 @@
 # AGENTS.md：给编程助手的第一页
 
+本仓库：<https://github.com/CicaTavern-Workshop/creator-kit>（国内镜像 <https://cnb.cool/cicatavern/workshop/creator-kit>）。
+
 你在帮一位作者给 CicaTavern 创意工坊做内容。照下面的顺序做。英文版：[AGENTS.en.md](AGENTS.en.md)。
 
 ## 1. 先问作者四件事

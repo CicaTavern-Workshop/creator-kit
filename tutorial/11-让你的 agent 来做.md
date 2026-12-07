@@ -10,7 +10,7 @@ Claude Code、Codex、Gemini CLI 这类编程助手（下面叫 agent）能替�
 
 把整个工具包文件夹放在 agent 能读到的地方：
 
-- 下载或克隆工具包，在这个文件夹里打开 agent；
+- 下载或克隆工具包（`git clone https://github.com/CicaTavern-Workshop/creator-kit.git`；打不开 GitHub 用国内镜像 `git clone https://cnb.cool/cicatavern/workshop/creator-kit.git`），在这个文件夹里打开 agent；
 - 或者把它复制进你自己的项目文件夹里。
 
 agent 一般会自己先读 `AGENTS.md`（Claude Code 读 `CLAUDE.md`，Gemini CLI 读 `GEMINI.md`，这两个文件都只有一句话：去读 `AGENTS.md`）。没读的话，开场时让它读。
