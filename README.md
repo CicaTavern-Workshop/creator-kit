@@ -61,6 +61,7 @@
 - [spec/](spec/README.md)：每种作品的格式说明、上限和 JSON Schema；[spec/checks.md](spec/checks.md) 是检查结果的代码表。
 - [api/](api/cicatavern.md)：卡片界面、脚本、插件能调用的接口：[CicaTavern 对象](api/cicatavern.md)、[酒馆助手兼容](api/tavern-helper.md)。
 - [skills/](skills/)：装进 Claude Code 或 Codex 的技能包，见 [教程 11](tutorial/11-让你的%20agent%20来做.md)。
+- [mosaic/mosaic.html](mosaic/mosaic.html)：给 18+ 作品的图打码的网页，双击用浏览器打开就能用，不用安装、不联网。框出来、逐张看、导出，打出来的码合收录规则（不透明的方块）。用法见 [教程 02](tutorial/02-带素材的卡（文件包）.md) 的「18+ 的图先打码」。
 
 ## 其他
 

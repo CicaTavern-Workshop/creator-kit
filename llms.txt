@@ -37,6 +37,10 @@
 
 - [tools/cica-workshop.mjs](tools/cica-workshop.mjs): 检查和打包命令（Node 18 以上，单文件）：new、check（--json 输出 code/level/where/message/fix）、pack、schema、version
 
+## 打码
+
+- [mosaic/mosaic.html](mosaic/mosaic.html): 给 18+ 的图打码的网页（双击在浏览器里打开，不联网）：拖框、逐张看、导出原格式原尺寸，码是不透明的方块，合收录规则。不做自动识别，agent 不要替作者判断图，请作者自己框、自己看
+
 ## 格式说明
 
 - [spec/README.md](spec/README.md): 每种作品一页的索引和共同的上限
@@ -68,4 +72,4 @@
 
 ## 授权
 
-- [LICENSE.md](LICENSE.md): 检查和打包命令 AGPL-3.0（用应用的代码打的），样板 MIT，文档 CC BY 4.0；做出来的作品归作者
+- [LICENSE.md](LICENSE.md): 检查和打包命令 AGPL-3.0（用应用的代码打的），样板和打码页 MIT，文档 CC BY 4.0；做出来的作品归作者
