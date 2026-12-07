@@ -7373,7 +7373,7 @@ var require_dist = __commonJS({
 
 // scripts/creator-kit-cli.mjs
 import { createHash as createHash4 } from "node:crypto";
-import { existsSync } from "node:fs";
+import { existsSync, realpathSync } from "node:fs";
 import { mkdir, readdir, readFile as readFile2, stat as stat2, writeFile } from "node:fs/promises";
 import path2 from "node:path";
 import { pathToFileURL } from "node:url";
@@ -14883,7 +14883,16 @@ var flushed = (stream) => new Promise((resolve) => {
     resolve();
   }
 });
-if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
+function runAsCommand() {
+  const typed = process.argv[1];
+  if (!typed) return false;
+  try {
+    return import.meta.url === pathToFileURL(realpathSync(typed)).href;
+  } catch {
+    return import.meta.url === pathToFileURL(typed).href;
+  }
+}
+if (runAsCommand()) {
   const code = await main(process.argv.slice(2));
   process.exitCode = code;
   await Promise.race([Promise.all([flushed(process.stdout), flushed(process.stderr)]), new Promise((resolve) => setTimeout(resolve, 1e4).unref())]);
