@@ -14876,7 +14876,19 @@ async function main(args) {
     return 2;
   }
 }
-if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) process.exit(await main(process.argv.slice(2)));
+var flushed = (stream) => new Promise((resolve) => {
+  try {
+    stream.write("", () => resolve());
+  } catch {
+    resolve();
+  }
+});
+if (import.meta.url === pathToFileURL(process.argv[1] ?? "").href) {
+  const code = await main(process.argv.slice(2));
+  process.exitCode = code;
+  await Promise.race([Promise.all([flushed(process.stdout), flushed(process.stderr)]), new Promise((resolve) => setTimeout(resolve, 1e4).unref())]);
+  process.exit(code);
+}
 export {
   check,
   kindOfFile,
